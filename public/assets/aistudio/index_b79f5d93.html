@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💼 Gestor Cuantitativo de Fondos Indexados · Linux v4.7.0</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">💼 GESTOR DE FONDOS INDEXADOS <span class="badge-linux">LINUX NATIVO v4.7.0</span></div>
+    <div class="topbar-actions">
+      <button id="btn-help" class="btn btn-secondary has-tooltip" type="button" title="Abre la ayuda interactiva de la aplicación y las novedades de la versión." data-tooltip="Abre la ayuda interactiva con el funcionamiento completo y las novedades de la versión.">❓ Ayuda</button>
+      <button id="btn-sync-yahoo" class="btn btn-secondary has-tooltip" type="button" title="Sincroniza cotizaciones, gastos, revisión semanal y radar Núcleo-Satélite." data-tooltip="Sincroniza cotizaciones y gastos corrientes (Morningstar, FT y Yahoo), actualiza la revisión semanal, recarga el catálogo y actualiza el radar Núcleo–Satélite.">Actualizar datos</button>
+      <button id="btn-preview" class="btn btn-secondary has-tooltip" type="button" title="Desplaza la vista al panel Reequilibrio de la cartera para consultar el aviso de Telegram, horarios, confirmaciones e importación." data-tooltip="Te lleva a «Reequilibrio de la cartera» para ver la vista previa de Telegram, configurar horarios, confirmar fondos en MyInvestor, fijar pesos o importar el catálogo.">Ver plan y avisos</button>
+      <button id="btn-send-telegram" class="btn btn-emerald has-tooltip tooltip-right" type="button" title="Envía ahora a Telegram el resumen del plan actual." data-tooltip="Envía inmediatamente a tu chat de Telegram el resumen actual del plan y avisos pendientes.">📡 Enviar Resumen Telegram</button>
+      <button id="btn-add-fund" class="btn btn-primary has-tooltip tooltip-right" type="button" title="Abre el asistente para añadir un nuevo fondo o ETF por ISIN." data-tooltip="Abre el formulario para dar de alta un nuevo fondo o ETF por ISIN, fecha, divisa y consulta automática de VL.">+ Añadir Fondo Indexado</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="status-banner" class="status-banner hidden"></div>
+    <section id="sec-today"></section>
+    <section id="sec-mode"></section>
+    <section id="sec-kpis" class="kpi-grid"></section>
+    <section id="sec-sliders"></section>
+    <section id="sec-table" class="card"></section>
+    <section id="sec-proposals" class="card"></section>
+    <section id="sec-satellite" class="card"></section>
+    <section id="sec-bogleheads" class="card"></section>
+    <section id="sec-charts"></section>
+  </main>
+
+  <div id="sec-add-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="add-modal-title"></div>
+  <div id="sec-help-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="help-modal-title"></div>
+  <div id="sec-settlement-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settlement-modal-title"></div>
+
+  <script type="module" src="/app-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Gestor Fondos · Puente MyInvestor",
+  "version": "1.0.0",
+  "description": "Captura posiciones y verificación MyInvestor hacia el Gestor local sin exponer credenciales.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://*.myinvestor.es/*",
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*"
+  ],
+  "background": { "service_worker": "sw.js", "type": "module" },
+  "action": { "default_title": "Sincronizar MyInvestor -> Gestor Local" },
+  "content_scripts": [
+    {
+      "matches": ["https://*.myinvestor.es/*"],
+      "js": ["main-hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://*.myinvestor.es/*"],
+      "js": ["isolated-bridge.js"],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}

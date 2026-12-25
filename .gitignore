@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+run/
+logs/
+backups/
+__pycache__/
+*.pyc
+data/
+public/assets/aistudio/portfolio-state_caa25223.json

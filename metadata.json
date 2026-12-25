@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Fondos Indexados",
+  "description": "Gestor cuantitativo de fondos indexados con rebalanceo Swedroe 5/25, lotes FIFO, radar Núcleo–Satélite, revisión semanal FT y panel Bogleheads.es consolidado en 10 archivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
